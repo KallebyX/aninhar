@@ -1,3 +1,20 @@
+# Aninhar
+
+**EN — Virtual support environment for parents/caregivers of children aged 0–24 months
+(Brazil).** Evidence-based guidance for newborn care, from a master's project at
+Universidade Franciscana (UFN, maternal-child health graduate program), led by a
+pediatrician/researcher. React/TypeScript frontend + Node/Express backend, Docker
+Compose setup. Status: public archive of that academic project — last repository update
+recorded in December 2025, not under active development here. Run locally:
+`docker compose up -d` (see `QUICKSTART.md`). License: no open-source license is
+granted here — it is part of a UFN master's project; contact the project owners about reuse.
+
+**PT — Ambiente virtual para pais/cuidadores de crianças de 0 a 24 meses**, projeto de
+mestrado da UFN. Status: arquivo público acadêmico, sem licença open source concedida.
+Detalhes abaixo.
+
+---
+
 # Projeto Aninhar 🏠
 
 > Apoio e orientação confiável para cuidados com recém-nascidos, baseados em evidências científicas.
